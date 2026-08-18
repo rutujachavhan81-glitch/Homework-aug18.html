@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Types of CSS</title>
+
+<style>
+       body{
+        background-color: pink;
+       } 
+
+    
+       .container{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+        padding: 40px;
+       }
+
+       .box{
+        border: 2px solid black;
+        height: 300px;
+        text-align: center;
+        padding: 100px;
+        background-color:lightcoral;
+       }
+
+
+       h1{
+        color: red; 
+        font-size: xx-large;
+       }
+
+       h2{
+        color:blue;
+       } 
+
+       p{
+        color:darkgreen;
+        font-size: xx-large;
+       } 
+
+      
+        .box:nth-child(1){
+        background-color: bisque;
+       } 
+
+     
+        .box:nth-child(2){
+        background-color:burlywood;
+       } 
+
+       
+        .box:nth-child(3){
+        background-color:azure;
+       } 
+
+       
+        .box:nth-child(4){
+        background-color:beige;
+       } 
+
+
+
+</style>
+
+</head>
+<body>
+
+
+    <Div class="container">
+
+        <div class="box">
+
+    <h1>Welcome to HTML & CSS Journey</h1> 
+    <h2>Type of CSS</h2>
+    <p>
+        1.Inline Css <br>
+        2.Internal Css <br>
+        3.External Css <br>
+    </p>
+
+    </Div>
+
+
+        <div class="box">
+
+    <h1>Welcome to HTML & CSS Journey</h1> 
+    <h2 >Inline CSS</h2>
+    <p>
+        Inline CSS is used inside HTML tag using style attribute.
+        It is used to apply style to a single element.
+    </p>
+    </Div> 
+
+
+        <div class="box">
+
+    <h1>Welcome to HTML & CSS Journey</h1> 
+    <h2>Internal CSS</h2>
+    <p>
+        Internal CSS is written inside the style tag in the head section. 
+        It is used to design a single HTML page. 
+    </p>
+
+    </Div>
+
+      <div class="box">
+
+    <h1>Welcome to HTML & CSS Journey</h1> 
+    <h2>External CSS</h2>
+    <p>
+        External CSS is written in a separate CSS file. 
+        It is used to apply the same style to many web pages. 
+    </p>
+
+    </Div>
+
+</body>
+</html>
